@@ -1,0 +1,32 @@
+{
+  "books": [
+    {
+      "title": "1",
+      "author": "1",
+      "year": "1",
+      "category": "1",
+      "rating": "1",
+      "coverColor": "#000000",
+      "id": "6NUbhAbuAyU"
+    },
+    {
+      "title": "11111",
+      "author": "11111",
+      "year": "1111",
+      "category": "11111",
+      "rating": "1111",
+      "coverColor": "#000000",
+      "id": "iNK63MwWzY0"
+    },
+    {
+      "title": "101asdasdasd",
+      "author": "23213AF",
+      "year": "2232323",
+      "category": "2131",
+      "rating": "31312",
+      "coverColor": "#000000",
+      "id": "SIKODlVEi4A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
